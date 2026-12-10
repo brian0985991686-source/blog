@@ -167,6 +167,27 @@ nav a:hover { color: var(--accent); }
 
 .loading, .empty { color: var(--muted); padding: 24px 0; }
 
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.post-nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-decoration: none;
+  max-width: 48%;
+}
+
+.post-nav-link span { color: var(--muted); font-size: 0.85rem; }
+.post-nav-link strong { color: var(--accent); font-weight: 600; line-height: 1.5; }
+.post-nav-link.next { text-align: right; align-items: flex-end; margin-left: auto; }
+
 .site-footer {
   border-top: 1px solid var(--border);
   padding: 24px 0 36px;

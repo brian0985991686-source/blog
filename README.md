@@ -34,7 +34,8 @@ blog/
 }
 ```
 
-3. commit 並 push 到 `main`，GitHub Pages 會在幾分鐘內自動更新。
+3. 更新 RSS 與 sitemap：`python3 tools/build_feed.py`
+4. commit 並 push 到 `main`，GitHub Pages 會在幾分鐘內自動更新。
 
 注意：`slug` 要和 Markdown 檔名一致（不含 `.md`），`date` 格式為 `YYYY-MM-DD`，列表會依日期由新到舊排序。
 

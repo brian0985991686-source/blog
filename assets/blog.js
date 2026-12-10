@@ -119,6 +119,21 @@ const Blog = (() => {
       if (!res.ok) throw new Error('無法載入文章內容');
       const md = await res.text();
       bodyEl.innerHTML = marked.parse(md);
+      const readEl = document.getElementById('postReadTime');
+      if (readEl) {
+        const minutes = Math.max(1, Math.round(md.replace(/\s/g, '').length / 400));
+        readEl.textContent = ` · 約 ${minutes} 分鐘`;
+      }
+      const navEl = document.getElementById('postNav');
+      if (navEl) {
+        const idx = posts.findIndex((p) => p.slug === slug);
+        const newer = idx > 0 ? posts[idx - 1] : null;
+        const older = idx >= 0 && idx < posts.length - 1 ? posts[idx + 1] : null;
+        navEl.innerHTML = [
+          older ? `<a class="post-nav-link" href="post.html?slug=${encodeURIComponent(older.slug)}"><span>← 上一篇</span><strong>${escapeHtml(older.title)}</strong></a>` : '<span></span>',
+          newer ? `<a class="post-nav-link next" href="post.html?slug=${encodeURIComponent(newer.slug)}"><span>下一篇 →</span><strong>${escapeHtml(newer.title)}</strong></a>` : '<span></span>'
+        ].join('');
+      }
     } catch (e) {
       titleEl.textContent = '找不到這篇文章';
       bodyEl.innerHTML = '<p>這篇文章可能已被移除或連結有誤。<a href="./">回文章列表</a></p>';

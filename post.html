@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>文章 — 林宥辰的部落格</title>
+<meta property="og:type" content="article">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="林宥辰的部落格 RSS" href="feed.xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -23,14 +26,15 @@
   <article class="post">
     <a class="back-link" href="./">← 回文章列表</a>
     <h1 id="postTitle">載入中…</h1>
-    <p class="post-meta"><span id="postDate"></span><span id="postTags"></span></p>
+    <p class="post-meta"><span id="postDate"></span><span id="postReadTime"></span><span id="postTags"></span></p>
     <div id="postBody" class="post-body"></div>
+    <nav id="postNav" class="post-nav"></nav>
   </article>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>© <span id="year"></span> 林宥辰 · 以 GitHub Pages 發佈</p>
+    <p>© <span id="year"></span> 林宥辰 · 以 GitHub Pages 發佈 · <a href="feed.xml">RSS 訂閱</a></p>
   </div>
 </footer>
 
