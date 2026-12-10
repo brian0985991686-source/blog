@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文章 — 林宥辰的部落格</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">林宥辰的部落格</a>
+    <nav>
+      <a href="./">文章</a>
+      <a href="about.html">關於我</a>
+      <a href="https://github.com/brian0985991686-source" target="_blank" rel="noopener">GitHub</a>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="切換深色/淺色模式">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="post">
+    <a class="back-link" href="./">← 回文章列表</a>
+    <h1 id="postTitle">載入中…</h1>
+    <p class="post-meta"><span id="postDate"></span><span id="postTags"></span></p>
+    <div id="postBody" class="post-body"></div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> 林宥辰 · 以 GitHub Pages 發佈</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/blog.js"></script>
+<script>
+  Blog.initPost();
+</script>
+</body>
+</html>

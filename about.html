@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>關於我 — 林宥辰的部落格</title>
+<meta name="description" content="關於林宥辰：程式、專案與學習紀錄">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">林宥辰的部落格</a>
+    <nav>
+      <a href="./">文章</a>
+      <a href="about.html">關於我</a>
+      <a href="https://github.com/brian0985991686-source" target="_blank" rel="noopener">GitHub</a>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="切換深色/淺色模式">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="post">
+    <h1>關於我</h1>
+    <div class="post-body">
+      <p>嗨，我是<strong>林宥辰</strong>，平常寫程式、做專案。這個部落格是我記錄開發心得、專案進度和學習筆記的地方。</p>
+
+      <h2>我正在做的專案</h2>
+      <ul>
+        <li><strong>智椅工坊</strong> — 一套椅子相關的管理系統，包含主系統（new-chair）與以 Supabase 為後端的唯讀 Data Center（new-chair-database-）。</li>
+        <li><strong>bigfish</strong> — 一個持續開發中的 Python 專案，包含機器人、遊戲、提醒與記帳等模組。</li>
+        <li><strong>影像特效實驗</strong> — 用 Python + Google MediaPipe 做影像辨識特效的練習專案。</li>
+      </ul>
+
+      <h2>找到我</h2>
+      <ul>
+        <li>GitHub：<a href="https://github.com/brian0985991686-source" target="_blank" rel="noopener">brian0985991686-source</a></li>
+      </ul>
+
+      <p>之後會陸續把專案的開發紀錄和踩坑心得寫到這裡，歡迎常來看看。</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> 林宥辰 · 以 GitHub Pages 發佈</p>
+  </div>
+</footer>
+
+<script src="assets/blog.js"></script>
+<script>
+  Blog.initCommon();
+</script>
+</body>
+</html>
